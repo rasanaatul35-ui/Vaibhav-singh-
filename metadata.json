@@ -1,0 +1,6 @@
+{
+  "name": "Disaster Shield",
+  "description": "Be Prepared, Stay Safe, Save Lives. Emergency SOS, live disaster alerts, offline safety and first-aid guides, nearby shelter finder, severe weather warnings, and family safety.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

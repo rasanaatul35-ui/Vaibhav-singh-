@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Disaster Shield</string>
+    <string name="tagline">Be Prepared, Stay Safe, Save Lives.</string>
+    <string name="closing_motto">Disaster Shield is not just an application; it is a step towards a safer, smarter and disaster-prepared society.</string>
+    <string name="welcome_title">Welcome to Disaster Shield</string>
+    <string name="sos_button_label">SOS EMERGENCY</string>
+    <string name="sos_button_sublabel">Tap for instant help &amp; location broadcast</string>
+    <string name="official_alert_badge">VERIFIED OFFICIAL</string>
+    <string name="community_alert_badge">COMMUNITY REPORT • UNVERIFIED</string>
+</resources>
